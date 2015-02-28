@@ -1,8 +1,8 @@
 Welcome to the Songtaste wiki!
 
-最新：
-http://songtaste.com/api/android/rec_list.php?p=1&n=20&tmp=0&callback=dm.st.fmNew
-
+- 最新：
+`http://songtaste.com/api/android/rec_list.php?p=1&n=20&tmp=0&callback=dm.st.fmNew`
+```
 dm.st.fmNew({
 	"code": 1,
 	"n": 20,
@@ -22,10 +22,11 @@ dm.st.fmNew({
 		"DevType": "0"
 	}]
 });
+```
 
-热门：
-http://songtaste.com/api/android/hot_song.php?p=1&n=20&tmp=0&callback=dm.st.fmHot
-
+- 热门：
+`http://songtaste.com/api/android/hot_song.php?p=1&n=20&tmp=0&callback=dm.st.fmHot`
+```
 dm.st.fmHot({
 	"total": 100,
 	"n": 20,
@@ -42,10 +43,11 @@ dm.st.fmHot({
 		"UpDT": "03-05"
 	}]
 });
+```
 
-标签：
-http://www.songtaste.com/api/android/tag_list.php?tmp=0&callback=dm.st.fmTag
-
+- 标签：
+`http://www.songtaste.com/api/android/tag_list.php?tmp=0&callback=dm.st.fmTag`
+```
 dm.st.fmTag({
 	"code": 1,
 	"total": 80,
@@ -54,10 +56,11 @@ dm.st.fmTag({
 		"istag": "1"
 	}]
 });
+```
 
-专辑：
-http://www.songtaste.com/api/android/hot_albums.php?tmp=0&callback=dm.st.fmAlbum
-
+- 专辑：
+`http://www.songtaste.com/api/android/hot_albums.php?tmp=0&callback=dm.st.fmAlbum`
+```
 dm.st.fmAlbum({
 	"code": 1,
 	"data": [{
@@ -66,10 +69,11 @@ dm.st.fmAlbum({
 		"album_icon": "http:\/\/image.songtaste.com\/images\/abu\/album.gif"
 	}]
 });
+```
 
-个人收藏：
-http://www.songtaste.com/api/android/collection_song.php?uid=6973651&p=1&n=20&tmp=0.5308938110247254&callback=dm.st.getDetailBackUser&code=utf8
-
+- 个人收藏：
+`http://www.songtaste.com/api/android/collection_song.php?uid=6973651&p=1&n=20&tmp=0.5308938110247254&callback=dm.st.getDetailBackUser&code=utf8`
+```
 dm.st.getDetailBackUser({
 	"code": 1,
 	"nextpage": 0,
@@ -89,10 +93,11 @@ dm.st.getDetailBackUser({
 	},
 	"data": ""
 });
+```
 
-歌曲：
-http://www.songtaste.com/api/android/songurl.php?songid=3131751&version=ST0.1.4.00_A1.6
-
+- 歌曲：
+`http://www.songtaste.com/api/android/songurl.php?songid=3131751&version=ST0.1.4.00_A1.6`
+```
 <req>
 	<code>1</code>
 	<singer_name>未知</singer_name>
@@ -103,10 +108,11 @@ http://www.songtaste.com/api/android/songurl.php?songid=3131751&version=ST0.1.4.
 	<Mbitrate />
 	<iscollection>0</iscollection>
 </req>
+```
 
-登陆：
-http://user.fe.duomi.com/userfe/
-
+- 登陆：
+`http://user.fe.duomi.com/userfe/`
+```
 <c>
 	<r>5b5f6b7f</r>
 	<t>1419014087</t>
@@ -114,13 +120,14 @@ http://user.fe.duomi.com/userfe/
 		<sc>OK</sc>
 	</srsh>
 </c>
+```
 
-注销：
+- 注销：
 
 
-个人信息：
-http://www.songtaste.com/api/android/isdmbind.php?id=10720576&format=xml
-
+- 个人信息：
+`http://www.songtaste.com/api/android/isdmbind.php?id=10720576&format=xml`
+```
 <req>
 	<code>1</code>
 	<data>
@@ -130,21 +137,23 @@ http://www.songtaste.com/api/android/isdmbind.php?id=10720576&format=xml
 		<avatar_big>http://image.songtaste.com/images/usericon/l/default.gif</avatar_big>
 	</data>
 </req>
+```
 
-收藏：
-http://www.songtaste.com/api/android/collection.php?uid=6973651&songid=3465278&format=xml
-
+- 收藏：
+`http://www.songtaste.com/api/android/collection.php?uid=6973651&songid=3465278&format=xml`
+```
 <req>
 	<code>1</code>
 	<msg>收藏成功!</msg>
 </req>
+```
 
-点赞：
-http://www.songtaste.com/api/android/support.php?uid=6973651&songid=3465278&format=xml
-
+- 点赞：
+`http://www.songtaste.com/api/android/support.php?uid=6973651&songid=3465278&format=xml`
+```
 <req>
 	<code>1</code>
 	<msg>操作成功!</msg>
 </req>
-
+```
 
